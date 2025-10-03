@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/e-commerce/static/css/main.9c07f5a3.css",
+    "main.js": "/e-commerce/static/js/main.7d4b057f.js",
+    "static/media/bootstrap-icons.woff?": "/e-commerce/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/e-commerce/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/e-commerce/index.html",
+    "main.9c07f5a3.css.map": "/e-commerce/static/css/main.9c07f5a3.css.map",
+    "main.7d4b057f.js.map": "/e-commerce/static/js/main.7d4b057f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c07f5a3.css",
+    "static/js/main.7d4b057f.js"
+  ]
+}
